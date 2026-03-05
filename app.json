@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Campground Reservation",
+    "slug": "campground-reservation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/app-icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.thecampground.reservation"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/app-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.thecampground.reservation"
+    },
+    "web": {
+      "favicon": "./assets/images/app-icon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
